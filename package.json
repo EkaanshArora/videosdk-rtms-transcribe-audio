@@ -21,7 +21,7 @@
     "vite": "^7.3.5"
   },
   "dependencies": {
-    "@zoom/videosdk": "^2.5.0",
+    "@zoom/videosdk": "^2.6.10",
     "crypto": "^1.0.1",
     "dotenv": "^17.4.2",
     "express": "^4.22.2",
